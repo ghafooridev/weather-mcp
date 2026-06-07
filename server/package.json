@@ -1,0 +1,22 @@
+{
+  "name": "@weather-mcp/server",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "weather": "./build/main.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/main.js",
+    "dev": "npm run build && node build/http.js",
+    "start": "node build/http.js",
+    "mcp": "npm run build && node build/main.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "^6.0.3"
+  }
+}
